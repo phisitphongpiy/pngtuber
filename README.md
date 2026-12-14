@@ -54,24 +54,6 @@ Written by **atomseptium**.
 1. Add a **Window Capture** source in OBS and select `PNGTuber Stage (Capture in OBS)`.
 2. Right-click the source, open **Filters**, and add a **Chroma Key** (or **Color Key**) filter matching your selected background color.
 
-## Building a Standalone Windows Executable (.exe)
-
-To package the script into a single `.exe` with a custom `icon.ico`:
-
-1. Place `icon.ico` in the same directory as `pngtuber.py`.
-2. Install PyInstaller:
-
-   ```bash
-   pip install pyinstaller
-   ```
-
-3. Build the executable:
-
-   ```bash
-   pyinstaller --noconfirm --onefile --windowed --icon="icon.ico" --add-data="icon.ico;." --collect-all sounddevice --name "PNGTuber" pngtuber.py
-   ```
-
-The compiled executable will be generated at `dist/PNGTuber.exe`. Settings will be saved in `pngtuber_config.json` in the same directory as the `.exe`.
 
 ## License
 
