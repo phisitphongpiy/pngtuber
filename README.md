@@ -22,20 +22,6 @@ Written by **atomseptium**.
 - `sounddevice`
 - `numpy`
 
-## Installation
-
-1. Clone or download this repository:
-
-   ```bash
-   git clone [https://github.com/atomseptium/pngtuber.git](https://github.com/atomseptium/pngtuber.git)
-   cd pngtuber
-   ```
-
-2. Install the required dependencies:
-
-   ```bash
-   pip install PyQt6 sounddevice numpy
-   ```
 
 ## Usage
 
