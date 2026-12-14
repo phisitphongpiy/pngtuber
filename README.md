@@ -4,6 +4,8 @@ A lightweight, real-time 2-state PNGTuber desktop application built with Python 
 
 Written by **atomseptium**.
 
+## exe in the "Releases", uwu
+
 ## Features
 
 - **2-State Audio Reactivity:** Switches cleanly between Idle and Speaking images using smoothed RMS microphone volume detection.
